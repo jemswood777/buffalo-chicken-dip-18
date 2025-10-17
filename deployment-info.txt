@@ -1,0 +1,4 @@
+Platform: Cloudflare Pages
+Deployed URL: https://buffalo-chicken-dip-18.pages.dev
+Project Name: buffalo-chicken-dip-18
+Deployment Date: 2025-10-17T13:36:09.879Z
